@@ -1,0 +1,32 @@
+  .mainbody {
+      width: 30vw;
+      height: 90vh;
+      background-color: rgb(97, 97, 117);
+      margin: auto;
+      margin-top: 40px;
+  }
+
+  .outputshower {
+      width: 27.5vw;
+      height: 17vh;
+      margin: 20px;
+      border: 1px solid black;
+      box-sizing: border-box;
+      font-size: 29px;
+  }
+
+  .operators {
+      margin: 20px;
+      margin-top: 50px;
+  }
+
+  button {
+      cursor: pointer;
+      margin-bottom: 20px;
+      width: 6.65vw;
+      height: 8vh;
+      border: 1px solid black;
+      box-sizing: border-box;
+      font-size: 30px;
+      font-weight: 500;
+  }
